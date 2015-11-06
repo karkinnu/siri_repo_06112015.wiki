@@ -20,5 +20,6 @@ Muutoksen teko projektiin:
   * Add to index
   * tee Pull varmuuden vuoksi
   * Commit - kirjoita kommentti - Commit and Push
+  * mikäli ei onnistunut (reject status) tee Pull ja yritä uudestaan
 
     
