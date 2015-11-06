@@ -17,13 +17,19 @@ Vanhan projektin haku GitHub:ssa:
 
 
 Muutoksen teko projektiin:
+  * tee muutos tiedostoon / tiedostoihin
   * STS
-    * tee muutos tiedostoon / tiedostoihin
     * tee Pull
     * Add to index
     * Commit - kirjoita kommentti - Commit and Push
     * mikäli ei onnistunut (reject status) tee Pull ja yritä uudestaan
   * Komentorivi
-    * 
+    * git pull
+    * git status
+    * git add "tiedosto/tiedostot" tai git --all/"folder"
+    * git commit -m "kommentti" tai git commit -am "kommentti" (tehdään samalla ADD)
+    * git push origin master
+
+    
 
     
