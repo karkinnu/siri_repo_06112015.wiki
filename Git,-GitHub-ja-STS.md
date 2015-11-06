@@ -18,6 +18,7 @@ Vanhan projektin haku GitHub:ssa:
 
 Muutoksen teko projektiin:
   * Add to index
+  * tee Pull varmuuden vuoksi
   * Commit - kirjoita kommentti - Commit and Push
 
     
