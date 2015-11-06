@@ -15,7 +15,6 @@ Vanhan projektin haku GitHub:ssa:
     * import - maven - existing maven project - next
     * browse kansio --> valitse pom file - finnish
 
-
 Muutoksen teko projektiin:
   * tee muutos tiedostoon / tiedostoihin
   * STS
@@ -30,6 +29,7 @@ Muutoksen teko projektiin:
     * git commit -m "kommentti" tai git commit -am "kommentti" (tehdään samalla ADD)
     * git push origin master
 
-    
+DANGER ZONE
+Elellisen commitin tuhoaminen --> git reset --soft HEAD~1
 
     
