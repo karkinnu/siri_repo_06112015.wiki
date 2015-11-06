@@ -1,7 +1,6 @@
-Mika voitko kirjoittaa jotain...
-
 Uusi projekti:
-  * .gitignore file
+  * tee uusi kansio
+  * kopio projekti tiedostot
   * git init
   * 
 
