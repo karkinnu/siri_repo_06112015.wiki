@@ -26,6 +26,8 @@ git add --all folder/
 
 PE 6.11 Etäpäivä
 
+Paikka: Jyväskylän Pääkirjasto/Kahvila Novelli
+
 Uusi repo 
 https://github.com/karkinnu/siri_repo_06112015 
 Projekti luotu uudestaan ja kaikki ottaneet saman pohjan.
