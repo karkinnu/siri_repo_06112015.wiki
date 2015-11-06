@@ -4,3 +4,15 @@ Uusi projekti:
   * git init
   * 
 
+
+Vanha projekti GitHubissa:
+  * tee kansio
+  * git clone esim. https://github.com/karkinnu/siri_repo_06112015.git
+  * git status --> katso tilanne
+  * git pull origin master --> kopio projekti GitHubista
+  * STS tai Eclipse
+    * workspace --> kansio (kts. yllä)
+    * import - maven - existing maven project - next
+    * brouse kansio --> valitse pom file - finnish
+
+    
