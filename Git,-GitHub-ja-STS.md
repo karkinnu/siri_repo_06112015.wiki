@@ -13,6 +13,6 @@ Vanhan projektin haku GitHub:ssa:
   * STS tai Eclipse
     * workspace --> kansio (kts. yllä)
     * import - maven - existing maven project - next
-    * brouse kansio --> valitse pom file - finnish
+    * browse kansio --> valitse pom file - finnish
 
     
