@@ -26,7 +26,7 @@ git add --all folder/
 
 PE 6.11 Etäpäivä
 
-Paikka: Jyväskylän Pääkirjasto/Kahvila Novelli
+Paikka: Jyväskylän Pääkirjasto/Kahvila Novellin kokoushuone
 
 Uusi repo 
 https://github.com/karkinnu/siri_repo_06112015 
