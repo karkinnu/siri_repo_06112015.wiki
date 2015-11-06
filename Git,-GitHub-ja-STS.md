@@ -30,6 +30,6 @@ Muutoksen teko projektiin:
     * git push origin master
 
 DANGER ZONE
-Elellisen commitin tuhoaminen --> git reset --soft HEAD~1
+  * Elellisen commitin tuhoaminen --> git reset --soft HEAD~1
 
     
