@@ -15,4 +15,9 @@ Vanhan projektin haku GitHub:ssa:
     * import - maven - existing maven project - next
     * browse kansio --> valitse pom file - finnish
 
+
+Muutoksen teko projektiin:
+  * Add to index
+  * Commit - kirjoita kommentti - Commit and Push
+
     
