@@ -5,7 +5,7 @@ Uusi projekti:
   * 
 
 
-Vanha projekti GitHubissa:
+Vanhan projektin haku GitHub:ssa:
   * tee kansio
   * git clone esim. https://github.com/karkinnu/siri_repo_06112015.git
   * git status --> katso tilanne
