@@ -31,7 +31,7 @@ Tänään:
 - 10 tärkeintä toiminnallisuutta ja niiden priorisointi
 - projektin nimi Siri
 - 6.11. aloitus face-to-face
--  AP1 Jouni kokeilee Spring – JPA:ta
+- AP1 Jouni kokeilee Spring – JPA:ta
 - 
 
 Aikataulu
