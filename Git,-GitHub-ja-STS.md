@@ -32,4 +32,6 @@ Muutoksen teko projektiin:
 DANGER ZONE
   * Edellisen commitin tuhoaminen --> git reset --soft HEAD~1
 
+ Tiedoston palauttaminen reposta 
+  * git checkout -- <file>
     
