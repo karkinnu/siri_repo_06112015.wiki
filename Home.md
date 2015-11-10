@@ -52,3 +52,8 @@ Roolien sopiminen
     -Projektipäälikkö - Kari
    - Arkkitehti ja Scrum Master - Seija
    - GitHub, CSS vastaava - Mika
+
+
+
+Linkkejä:
+http://www.mkyong.com/spring-security/spring-security-hello-world-annotation-example/
