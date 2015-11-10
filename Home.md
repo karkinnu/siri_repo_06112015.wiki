@@ -55,5 +55,4 @@ Roolien sopiminen
 
 
 
-Linkkejä:
-http://www.mkyong.com/spring-security/spring-security-hello-world-annotation-example/
+
