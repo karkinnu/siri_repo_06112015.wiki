@@ -32,3 +32,6 @@ Uusi repo
 https://github.com/karkinnu/siri_repo_06112015 
 Projekti luotu uudestaan ja kaikki ottaneet saman pohjan.
 Kaikilla ympäristö kunnossa.
+
+MA 9.11 - PE 13.11
+Tikanmajalla projektityöskentelyä.
