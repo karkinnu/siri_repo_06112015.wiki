@@ -8,6 +8,7 @@ Uusi projekti:
 Vanhan projektin haku GitHub:ssa:
   * tee kansio
   * git clone esim. https://github.com/karkinnu/siri_repo_06112015.git
+  * cd esim. siri_repo_06112015
   * git status --> katso tilanne
   * git pull origin master --> kopio projekti GitHubista
   * STS tai Eclipse
