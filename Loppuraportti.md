@@ -1,0 +1,25 @@
+Projektin tarkoitus oli tuottaa pieni osa toiminnallisuutta asiakkaanhallintajärjestelmään.
+Järjestelmä nimeksi sovittiin Siri. 
+
+Projektiryhmän tavoitteena ei ollut niinkään tuottaa mahdollisimman montaa toiminnallisuutta
+vaan pikemminkin opiskella kurssilla vielä vähän hämärän peittoon jääneitä asioita ja 
+saada rutiinia uusien työkalujen käyttöön. Tarkoituksena oli että kaikki kehitystyöhön liittyvät asiat olisi
+ainakin jollakin tasolla huomioitu esim. JUnit testit ( DAO ja kontrolleri testit), validointi ja logitus, lokalosointi. Kommentointi jäi ajanpuutteen vuoksi vähälle. 
+
+Projektiryhmä taktiikka oli tekemisen kautta oppiminen. Alkupään suunnittelu jätettiin minimiin ja jotta itse tekemiseen jäi enemmän aikaa.
+
+Projektiryhmän yhteistyö sujui hyvin etätyöstä huolimatta. Skypechat oli kokoajan päällä ja puheyhteys tarvittaessa. 
+
+Suurimpia haasteita projektissa oli Java-konffauksella toimivan Springin ja gitin käyttö.
+Niiden opiskeluun meni paljon aikaa.
+Kurssin koneet ovat myös aika tehottomia ja STS saattoi kaatua monta kertaa päivässä.
+
+
+Projektiin valittiin 10 user storya asiakkaan listalta.
+Kahdessa viikossa niistä saatiin valmiiksi 4 tärkeintä.
+
+
+
+
+
+
