@@ -7,6 +7,10 @@
 *       pomo ja admin
 *       tunnukselliset
 
+2. Haluan hallita käyttäjien oikeuksia
+*    Haluan säätää käyttäjien oikeuksia
+
+
 **Myyjän tarinat**
 
 1. Haluan tallentaa uusia asiakkaita.
