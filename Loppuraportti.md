@@ -37,6 +37,14 @@ Kahdessa viikossa niistä saatiin valmiiksi 4 tärkeintä
 - Asiakkaan hallinta
 - Yritysten hallinta
 
+Suurimman päävaivaa aiheuttaneet ongelmat:
+- JPA konffausten ymmärtäminen niin että pystyi lisäämään tarvittavat konffaukset ( mm. kuvahakemisto ) 
+- Spring security
+- DAO testaus
+- Controller testaus ( Mockito ) 
+
+
+
 Havaitut puutteet toteutuksessa:
 - loggautunut user ei näy joka sivulla ( user on kyllä sessiossa )
 - Validoinnit tehty vain perustasolla, esim. puh. numeron tarkistus puuttuu
