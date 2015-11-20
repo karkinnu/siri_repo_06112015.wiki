@@ -7,9 +7,7 @@
 *       pomo ja admin
 *       tunnukselliset
 
-2. Haluan hallita käyttäjien oikeuksia
-*    Haluan säätää käyttäjien oikeuksia
-
+2. Haluan hallita käyttäjien oikeuksia 
 
 **Myyjän tarinat**
 
