@@ -19,7 +19,7 @@ vaan pikemminkin opiskella kurssilla vielä vähän hämärän peittoon jäänei
 saada rutiinia uusien työkalujen käyttöön. Tarkoituksena oli että kaikki kehitystyöhön liittyvät asiat olisi
 ainakin jollakin tasolla huomioitu esim. JUnit testit ( DAO ja kontrolleri testit), validointi ja logitus, lokalosointi jne.  Kommentointi ja virhetilanteiden käsittely jäi ajanpuutteen vuoksi vähälle.
 
-Projektiryhmä taktiikka oli tekemisen kautta oppiminen. Alkupään suunnittelu jätettiin minimiin ja jotta itse tekemiseen jäi enemmän aikaa.
+Projektiryhmä taktiikka oli tekemisen kautta oppiminen. Alkupään suunnittelu jätettiin minimiin ja jotta itse tekemiseen jäi enemmän aikaa. Aikaa tosin paloi enemmän kuin normaali 7 tuntia päivässä. Joskus saattoi mennä puolille öin :).
 
 Projektiryhmän yhteistyö sujui hyvin etätyöstä huolimatta. Skypechat oli kokoajan päällä ja puheyhteys tarvittaessa. Pari kertaa kokoonnuttiin muissa tiloissa kun Tikanmaja ei ollut käytettävissä.
 
